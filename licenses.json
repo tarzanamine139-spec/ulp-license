@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "min_version": "1.0.0",
+  "message": "New version available - contact the admin to update.",
+  "licenses": {
+    "A1B2C3D4E5F6": { "name": "Badar", "expires": "2027-01-01" },
+    "11AA22BB33CC": { "name": "user2", "expires": "" }
+  }
+}
