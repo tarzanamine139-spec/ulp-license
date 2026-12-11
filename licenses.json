@@ -3,7 +3,7 @@
   "min_version": "1.0.0",
   "message": "New version available - contact the admin to update.",
   "licenses": {
-    "A1B2C3D4E5F6": { "name": "Badar", "expires": "2027-01-01" },
-    ""A61E71549C0411C4E9E05E2F": {"name": "lrt"}
+    "1C48BA1022F169262746B402": { "name": "user1", "expires": "2027-01-01" },
+    "A61E71549C0411C4E9E05E2F": {"name": "lrt"}
   }
 }
